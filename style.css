@@ -1,0 +1,129 @@
+
+/* style.css - Assure Financial Solutions (Corporate blue theme) */
+
+:root{
+  --blue:#003366;
+  --blue-2:#0055a5;
+  --muted:#6b7280;
+  --bg:#f8f9fa;
+  --max-width:1100px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, Arial, sans-serif;
+  background:var(--bg);
+  color:#111827;
+  line-height:1.6;
+}
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:20px;
+}
+
+/* Header */
+.site-header{
+  background:#fff;
+  border-bottom:1px solid #e6eef8;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo img{
+  height:220px;
+}
+.main-nav a{
+  color:var(--blue);
+  text-decoration:none;
+  margin-left:18px;
+  font-weight:600;
+}
+.main-nav a:hover{ text-decoration:underline }
+
+/* Hero */
+.hero{
+  background: linear-gradient(180deg, rgba(0,83,153,0.06), rgba(255,255,255,0));
+  padding:40px 20px;
+  text-align:center;
+}
+.hero h1{
+  color:var(--blue);
+  margin:10px 0;
+  font-size:28px;
+}
+.tagline{ color:var(--muted); margin-bottom:18px; }
+.primary-btn{
+  display:inline-block;
+  background:var(--blue-2);
+  color:#fff;
+  padding:12px 20px;
+  border-radius:6px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+}
+.primary-btn:hover{ background:var(--blue) }
+
+/* Sections */
+.section{ padding:28px 0; background:transparent }
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:16px;
+}
+.card{
+  background:#fff;
+  padding:18px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(3,64,120,0.06);
+}
+
+/* Why list */
+.why-list{ list-style:disc; padding-left:20px; color:var(--muted) }
+
+/* Contact */
+.contact-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:18px;
+  margin-top:16px;
+}
+.contact-btn{
+  display:inline-block;
+  background:var(--blue-2);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:6px;
+  text-decoration:none;
+}
+.contact-info p{ margin:6px 0; font-weight:600; color:var(--muted) }
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:1px solid #d1d5db;
+  border-radius:6px;
+}
+.contact-form textarea{ min-height:120px; resize:vertical }
+
+/* Footer */
+.site-footer{
+  background:var(--blue);
+  color:#fff;
+  padding:14px 0;
+  text-align:center;
+  margin-top:30px;
+}
+
+/* Responsive */
+@media (max-width:800px){
+  .header-inner{ flex-direction:column; gap:12px; text-align:center }
+  .contact-grid{ grid-template-columns:1fr; }
+  .logo img{ height:50px }
+}
